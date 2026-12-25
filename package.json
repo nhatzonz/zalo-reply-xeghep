@@ -1,0 +1,22 @@
+{
+  "name": "zalo-reply-xeghep",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Đọc tin tìm xe ghép trong nhóm Zalo, tự trả lời OK khi đúng bộ lọc, quản lý qua web",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "tweetnacl": "^1.0.3",
+    "zca-js": "^2.4.0"
+  },
+  "devDependencies": {
+    "ws": "^8.18.0"
+  }
+}
